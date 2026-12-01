@@ -1,4 +1,7 @@
-# GB Interceptor
+# Important note by Pascal Zaugg
+I haven't tested this, yet. Anyways no guarantees given that this will work!
+
+# GB Interceptor + Cartridge
 Capture or stream Game Boy gameplay footage via USB without modifying the Game Boy.
 
 This open source and open hardware Game Boy adapter uses an rp2040 to capture the communication on the cartridge bus. This data is fed into an emulator, rendered and then offered as a USB video class device.
@@ -60,4 +63,11 @@ Most users should just install the latest release uf2 as described in the [Build
 Make sure to check out the submodules too and specifically make sure that the [TinyUSB](https://github.com/hathach/tinyusb) submodule is at least on version 0.14.0 as the Pico SDK currently references an older version. (Also see [#3](https://github.com/Staacks/gbinterceptor/issues/3))
 
 # License
-The code is released under the GNU General Public Licence 3 and the design files (PCB layout and 3d printed case) are released under the Creative Commons licence CC-BY 4.0.
+The code is released under the GNU General Public Licence 3 and the design files (3d printed case) are released under the Creative Commons licence CC-BY 4.0 by Sebastian Staacks
+
+The design "GB Interceptor + Cartridge" files are licensed under the Creative Commons Attribution License (CC-BY 4.0) by Pascal Zaugg.
+
+Building upon GB Interceptor by Sebastian Staacks (@diconx) and GB-CART32K-A by Joonas Javanainen (Gekkio) (both CC-BY licenses)
+
+# Want to support me?
+Like what you see? Give credit to Sebastian Staacks and Joonas Javanainen. Give to charity e.g. https://www.givedirectly.org/ and tell me about it!
