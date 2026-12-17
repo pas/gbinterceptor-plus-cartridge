@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "gb-stream-cart-symbols")(type "KiCad")(uri "${KIPRJMOD}/gb-stream-cart-symbols.kicad_sym")(options "")(descr ""))
+)
