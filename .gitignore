@@ -1,3 +1,4 @@
 pcb/kicad/gb-stream-cart-backups/*
 pcb/kicad/gb-stream-cart-backups/
 pcb/kicad/gb-stream-cart-backups
+*.lck
