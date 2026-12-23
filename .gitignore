@@ -4,3 +4,4 @@ pcb/kicad/gb-stream-cart-backups
 *.lck
 ~*
 .*
+.history
